@@ -1,0 +1,6 @@
+[
+ {"out":"examples/headline-square.png","size":"square","kind":"headline","kicker":"Our new website is live","text":"You didn't start your business to do *admin.*"},
+ {"out":"examples/quote-square.png","size":"square","kind":"quote","kicker":"Client story · Hospitality","text":"Their communication is not just prompt, but also far more personal and knowledgeable than anything automated.","attribution":"Jeremy Pang, Founder, School of Wok"},
+ {"out":"examples/quote-landscape.png","size":"landscape","kind":"quote","kicker":"Client story · Trades","text":"Nicki and Sara are quicker and more efficient than we are and have massively elevated the service we give.","attribution":"Gareth Watkins, Director, Peacocks Pest Control"},
+ {"out":"examples/headline-google.png","size":"google","kind":"headline","kicker":"Making Tax Digital","text":"Sole traders over £30,000 join MTD on *6 April 2027.*"}
+]
